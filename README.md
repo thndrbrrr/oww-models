@@ -5,6 +5,7 @@ Wake-word models for [openWakeWord](https://github.com/dscripka/openWakeWord), a
 
 | Model | Wake word | File | Model card |
 |-------|-----------|------|------------|
+| `zelda` | "Zelda" | [models/zelda_v5.onnx](https://github.com/thndrbrrr/oww-models/raw/main/models/zelda_v5.onnx) | [zelda_v5.md](models/zelda_v5.md) |
 | `zelda` | "Zelda" | [models/zelda_v4.onnx](https://github.com/thndrbrrr/oww-models/raw/main/models/zelda_v4.onnx) | [zelda_v4.md](models/zelda_v4.md) |
 
 `models/SHA256SUMS` lists each file's SHA-256; check a download with
