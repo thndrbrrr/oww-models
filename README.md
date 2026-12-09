@@ -27,6 +27,6 @@ may use, share and adapt them, but:
 - **NonCommercial:** not for commercial use.
 - **ShareAlike:** a model derived from them, e.g. fine-tuned, must be under the same license.
 
-They're trained with openWakeWord's training pipeline, on data some of which is licensed for
+They're trained with a variation of openWakeWord's training pipeline, on data some of which is licensed for
 non-commercial use only, as openWakeWord's own models are. The license covers the models only;
 Pincer, which runs them, is GPL-3.0-or-later, and the GPL doesn't cover them.
